@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sciposter · Give your agent your paper, get a print-ready conference poster.</title>
+<meta name="description" content="Give your agent your paper, get a print-ready conference poster. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/sciposter-md/">
+<meta name="theme-color" content="#0a3fd6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sciposter">
+<meta property="og:description" content="Give your agent your paper, get a print-ready conference poster.">
+<meta property="og:url" content="https://isatimur.github.io/sciposter-md/">
+<meta property="og:image" content="https://isatimur.github.io/sciposter-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Sciposter: Give your agent your paper, get a print-ready conference poster.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="Sciposter home">sciposter</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a class="nav-btn" href="https://github.com/isatimur/sciposter-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source agent skill + zero-dependency CLI</p>
+        <h1>Give your agent your paper, get a print-ready conference poster.</h1>
+        <p class="lede">Your agent turns a paper into Markdown, checks that the text fits, and renders one poster file. Print it at A0, A1, 36 by 48 inch, or 48 by 36 inch.</p>
+        <div class="cta">
+          <a class="btn" href="https://github.com/isatimur/sciposter-md">View on GitHub</a>
+          <a class="btn btn-quiet" href="#install">Install the skill</a>
+        </div>
+        <p class="one-liner"><code>$ npx github:isatimur/sciposter-md render poster.md</code></p>
+      </div>
+      <figure class="hero-art">
+        <a href="examples/paper-gliders-cobalt.html"><img src="shots/hero.jpg" width="1800" height="1274" alt="An A0 landscape poster in the cobalt theme: a blue title band, four columns of text, a figure, a line chart, a table, a key-finding callout and a QR code"></a>
+        <figcaption><b>Real output.</b> The cobalt theme, A0 landscape, four columns. An invented study.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">One file, ready for the print shop</h2>
+      <ul class="facts">
+        <li><b>Fits its page.</b> The text scales to fill the paper. Body text never falls under 24 pt at A0.</li>
+        <li><b>Charts from tables.</b> Bar, line and scatter charts drawn as SVG from a small data table.</li>
+        <li><b>Figures, callouts, QR.</b> Your image files, key findings and a QR code for your link.</li>
+        <li><b>A4 handout.</b> The same file renders as a one-page handout.</li>
+        <li><b>Any script.</b> User text is escaped, and Arabic or Hebrew runs right to left.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="how-title">Ask your agent</h2>
+        <blockquote class="ask">“Make an A0 landscape poster from my paper. Use four columns and put the QR code on the project page.”</blockquote>
+      </div>
+      <ol class="steps">
+        <li><div><b>Write.</b> <span>The agent turns your paper into a short Markdown file: sections, figures, data tables, one key finding.</span></div></li>
+        <li><div><b>Check.</b> <span>It validates the file. A warning says how many words to cut when the text will not fit.</span></div></li>
+        <li><div><b>Print.</b> <span>It renders one HTML file at the paper size you chose, and an optional PDF.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type, colour and layout. Every image here is real output from the engine. Open one to see the poster itself.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/paper-gliders-cobalt.html"><img src="shots/theme-cobalt.jpg" width="1800" height="1274" loading="lazy" alt="Cobalt theme: white page, a cobalt title band and cobalt section bars"></a>
+          <figcaption><b>cobalt</b> Swiss white and cobalt, set in Geist. <code>default</code></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/paper-gliders-journal.html"><img src="shots/theme-journal.jpg" width="1800" height="1274" loading="lazy" alt="Journal theme: ivory paper, oxblood rules and a centred serif title"></a>
+          <figcaption><b>journal</b> Ivory paper and oxblood rules, set in Source Serif.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/paper-gliders-midnight.html"><img src="shots/theme-midnight.jpg" width="1800" height="1274" loading="lazy" alt="Midnight theme: an ink-blue ground with raised cards and amber labels"></a>
+          <figcaption><b>midnight</b> Ink-blue ground, amber labels, Space Grotesk and Plex.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/paper-gliders-field.html"><img src="shots/theme-field.jpg" width="1800" height="1274" loading="lazy" alt="Field theme: warm paper, forest green and ochre with soft cards"></a>
+          <figcaption><b>field</b> Warm paper, forest green and ochre, set in Fraunces.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/paper-gliders-press.html"><img src="shots/theme-press.jpg" width="1800" height="1274" loading="lazy" alt="Press theme: a black masthead, a vermilion strip and heavy upper-case heads"></a>
+          <figcaption><b>press</b> Black masthead and vermilion strip, set in Archivo and Newsreader.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Five posters in five sizes. Open one to see the full page, or read its Markdown in the repository.</p>
+      <div class="examples">
+        <figure>
+          <a href="examples/moss-walls-cobalt.html"><img src="shots/example-moss-walls.jpg" width="1800" height="2546" loading="lazy" alt="A0 portrait poster about moss walls in a school courtyard, in the cobalt theme"></a>
+          <figcaption><a href="https://github.com/isatimur/sciposter-md/blob/main/examples/moss-walls.md">Moss walls</a><span class="meta">cobalt · A0 · 3 columns</span></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/tea-cooling-journal.html"><img src="shots/example-tea-cooling.jpg" width="1800" height="2549" loading="lazy" alt="A1 portrait poster about tea cooling in three mugs, in the journal theme"></a>
+          <figcaption><a href="https://github.com/isatimur/sciposter-md/blob/main/examples/tea-cooling.md">Tea in three mugs</a><span class="meta">journal · A1 · 2 columns</span></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/rooftop-garden-ar-field.html"><img src="shots/example-rooftop-garden-ar.jpg" width="1800" height="2400" loading="lazy" alt="36 by 48 inch poster in Arabic, set right to left, in the field theme"></a>
+          <figcaption><a href="https://github.com/isatimur/sciposter-md/blob/main/examples/rooftop-garden-ar.md">Rooftop garden, in Arabic</a><span class="meta">field · 36x48 in · right to left</span></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/night-pollinators-midnight.html"><img src="shots/example-night-pollinators.jpg" width="1800" height="1350" loading="lazy" alt="48 by 36 inch landscape poster about porch lights and moths, in the midnight theme"></a>
+          <figcaption><a href="https://github.com/isatimur/sciposter-md/blob/main/examples/night-pollinators.md">Porch lights and moths</a><span class="meta">midnight · 48x36 in · 4 columns</span></figcaption>
+        </figure>
+        <figure>
+          <a href="examples/paper-gliders-press.html"><img src="shots/example-paper-gliders.jpg" width="1800" height="1274" loading="lazy" alt="A0 landscape poster about paper gliders, in the press theme"></a>
+          <figcaption><a href="https://github.com/isatimur/sciposter-md/blob/main/examples/paper-gliders.md">Paper gliders</a><span class="meta">press · A0 landscape · 4 columns</span></figcaption>
+        </figure>
+      </div>
+      <p class="fiction">Every lab, author and result in these examples is invented. Nothing here is real research.</p>
+    </div>
+  </section>
+
+  <section id="install" class="band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/sciposter-md
+/plugin install sciposter-md@sciposter-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/sciposter-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/sciposter-md render poster.md --size a0 --out poster.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">sciposter</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/sciposter-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

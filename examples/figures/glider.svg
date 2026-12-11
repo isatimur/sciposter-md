@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="Helvetica, Arial, sans-serif" font-size="29" fill="#111">
+  <rect width="640" height="340" fill="#fff"/>
+  <!-- a paper glider seen from above -->
+  <path d="M290 30 L530 180 L320 160 L290 240 L260 160 L50 180 Z" fill="#f1efe9" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M290 30 L290 240" stroke="#111" stroke-width="2.5" stroke-dasharray="8 7"/>
+  <path d="M290 30 L320 160 M290 30 L260 160" stroke="#111" stroke-width="2.5"/>
+  <!-- wingspan -->
+  <path d="M50 270 H530" stroke="#e23a1c" stroke-width="3.5"/>
+  <path d="M50 258 V282 M530 258 V282" stroke="#e23a1c" stroke-width="3.5"/>
+  <text x="290" y="312" text-anchor="middle" fill="#e23a1c" font-weight="700">wingspan</text>
+  <!-- length -->
+  <path d="M580 30 V240" stroke="#111" stroke-width="3.5"/>
+  <path d="M568 30 H592 M568 240 H592" stroke="#111" stroke-width="3.5"/>
+  <text transform="translate(622 135) rotate(-90)" text-anchor="middle" font-weight="700">length</text>
+</svg>

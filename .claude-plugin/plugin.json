@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sciposter-md",
+  "displayName": "Sciposter",
+  "version": "0.1.0",
+  "description": "Give your agent your paper, get a print-ready conference poster. A0, A1 and 36x48 inch sizes, charts, figures, a QR code, an A4 handout and five themes. Install: /plugin marketplace add isatimur/sciposter-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/sciposter-md/",
+  "repository": "https://github.com/isatimur/sciposter-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sciposter social preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: linear-gradient(115deg, #ffffff 0%, #f4f6fb 40%, #e6ebf3 100%); color: #0b1220; font-family: "Geist", "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; position: relative; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 490px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 500 22px/1 ui-monospace, "SF Mono", Menlo, monospace; color: #0a3fd6; letter-spacing: .04em; }
+  h1 { font-weight: 700; font-size: 104px; line-height: .95; letter-spacing: -.055em; color: #0a3fd6; }
+  p { font-size: 30px; line-height: 1.25; color: #3d4658; letter-spacing: -.01em; }
+  .tags { font: 500 19px/1 ui-monospace, "SF Mono", Menlo, monospace; display: flex; gap: 12px; margin-top: 6px; }
+  .tags span { border: 2px solid #0b1220; padding: 8px 12px; border-radius: 6px; }
+  .poster { position: absolute; left: 600px; top: 150px; width: 740px; box-shadow: 0 2px 4px rgba(11,18,32,.1), 0 30px 60px -14px rgba(11,18,32,.38); }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #0a3fd6; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="name">sciposter-md</div>
+    <h1>sciposter</h1>
+    <p>Give your agent your paper, get a print-ready conference poster.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="poster" src="../../site/shots/hero.jpg" alt="">
+  <div class="bar"></div>
+</body>
+</html>

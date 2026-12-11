@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#0b1220">
+  <rect width="640" height="380" fill="#fff"/>
+  <!-- the courtyard -->
+  <rect x="40" y="76" width="560" height="228" fill="#f3f5f9" stroke="#0b1220" stroke-width="3"/>
+  <!-- brick wall, top -->
+  <rect x="40" y="50" width="560" height="26" fill="#c9ced9" stroke="#0b1220" stroke-width="3"/>
+  <path d="M96 50v26M152 50v26M208 50v26M264 50v26M320 50v26M376 50v26M432 50v26M488 50v26M544 50v26" stroke="#0b1220" stroke-width="2"/>
+  <text x="320" y="34" text-anchor="middle" font-weight="700">Brick wall</text>
+  <!-- moss wall, bottom -->
+  <rect x="40" y="304" width="560" height="26" fill="#0a3fd6" stroke="#0b1220" stroke-width="3"/>
+  <g fill="#7fa2ff">
+    <circle cx="82" cy="317" r="6"/><circle cx="142" cy="317" r="6"/><circle cx="202" cy="317" r="6"/><circle cx="262" cy="317" r="6"/>
+    <circle cx="320" cy="317" r="6"/><circle cx="378" cy="317" r="6"/><circle cx="438" cy="317" r="6"/><circle cx="498" cy="317" r="6"/><circle cx="558" cy="317" r="6"/>
+  </g>
+  <text x="320" y="364" text-anchor="middle" font-weight="700">Moss wall</text>
+  <!-- loggers -->
+  <g fill="#fff" stroke="#0b1220" stroke-width="3">
+    <circle cx="120" cy="112" r="11"/><circle cx="320" cy="112" r="11"/><circle cx="520" cy="112" r="11"/>
+    <circle cx="120" cy="268" r="11"/><circle cx="320" cy="268" r="11"/><circle cx="520" cy="268" r="11"/>
+  </g>
+  <!-- benches -->
+  <g fill="#0b1220">
+    <rect x="182" y="105" width="76" height="14" rx="4"/><rect x="382" y="105" width="76" height="14" rx="4"/>
+    <rect x="182" y="261" width="76" height="14" rx="4"/><rect x="382" y="261" width="76" height="14" rx="4"/>
+  </g>
+  <!-- key -->
+  <circle cx="150" cy="190" r="10" fill="#fff" stroke="#0b1220" stroke-width="3"/>
+  <text x="172" y="200">logger</text>
+  <rect x="352" y="183" width="44" height="14" rx="4"/>
+  <text x="408" y="200">bench</text>
+</svg>

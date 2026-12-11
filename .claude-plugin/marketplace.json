@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "sciposter-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent your paper, get a print-ready conference poster. Install via /plugin marketplace add isatimur/sciposter-md or npx skills add isatimur/sciposter-md.",
+  "plugins": [
+    {
+      "name": "sciposter-md",
+      "source": "./",
+      "description": "sciposter-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/sciposter-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

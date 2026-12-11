@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#0c1220">
+  <rect width="640" height="340" fill="#fff"/>
+  <!-- three porch lamps on one rail, each over its own flower box -->
+  <g stroke="#0c1220" stroke-width="3" fill="none">
+    <path d="M120 24 V64 M320 24 V64 M520 24 V64"/>
+    <path d="M30 24 H610"/>
+  </g>
+  <g stroke="#0c1220" stroke-width="3">
+    <path d="M92 64 H148 L164 110 H76 Z" fill="#ffc145"/>
+    <path d="M292 64 H348 L364 110 H276 Z" fill="#ff7a90"/>
+    <path d="M492 64 H548 L564 110 H476 Z" fill="#c9d0de"/>
+  </g>
+  <g opacity=".3">
+    <path d="M76 110 L44 262 H196 L164 110 Z" fill="#ffc145"/>
+    <path d="M276 110 L244 262 H396 L364 110 Z" fill="#ff7a90"/>
+  </g>
+  <text x="120" y="150" text-anchor="middle" font-weight="700">warm</text>
+  <text x="320" y="150" text-anchor="middle" font-weight="700">red</text>
+  <text x="520" y="150" text-anchor="middle" font-weight="700">off</text>
+  <!-- flower boxes -->
+  <g fill="#e6e9f0" stroke="#0c1220" stroke-width="3">
+    <rect x="44" y="270" width="152" height="44"/><rect x="244" y="270" width="152" height="44"/><rect x="444" y="270" width="152" height="44"/>
+  </g>
+  <g stroke="#0c1220" stroke-width="3" fill="#fff">
+    <path d="M84 254 V270 M156 254 V270 M284 254 V270 M356 254 V270 M484 254 V270 M556 254 V270" fill="none"/>
+    <circle cx="84" cy="242" r="13"/><circle cx="156" cy="242" r="13"/><circle cx="284" cy="242" r="13"/>
+    <circle cx="356" cy="242" r="13"/><circle cx="484" cy="242" r="13"/><circle cx="556" cy="242" r="13"/>
+  </g>
+</svg>

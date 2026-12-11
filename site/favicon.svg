@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Sciposter</title>
+  <rect x="4" y="8" width="56" height="48" rx="5" fill="#ffffff" stroke="#0a3fd6" stroke-width="4"/>
+  <rect x="4" y="8" width="56" height="16" rx="3" fill="#0a3fd6"/>
+  <path d="M14 34h14M14 41h14M14 48h9" stroke="#0b1220" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36 50V40M43 50V33M50 50V37" stroke="#0a3fd6" stroke-width="5" stroke-linecap="round"/>
+</svg>

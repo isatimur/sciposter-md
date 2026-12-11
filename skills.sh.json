@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Sciposter",
+      "description": "Give your agent your paper, get a print-ready conference poster.",
+      "skills": ["sciposter-md"]
+    }
+  ]
+}
