@@ -96,3 +96,16 @@ Tell the user the output paths, the theme, the size and columns, and any warning
 - **A figure does not show.** The path is relative to `poster.md`. Use PNG, JPEG, SVG, GIF or WebP.
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the font link on purpose.
 - **An extra page prints.** Print at the poster's own page size, with margins "None" and scale 100%.
+
+## Related skills
+
+When the job grows past sciposter-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/sciposter-md.
+
+- `infographic-md`, when a result needs a standalone infographic: `/plugin install infographic-md@artifacts`
+- `whitepaper-md`, when the work needs a full paper layout: `/plugin install whitepaper-md@artifacts`
+- `badge-md`, when the conference needs name badges: `/plugin install badge-md@artifacts`
+
+From other collections:
+
+- `slideshow` from heygen-com/hyperframes, when the poster becomes slides for the talk: `npx skills add heygen-com/hyperframes --skill slideshow`
+- `research` from mattpocock/skills, when the poster needs sources checked first: `npx skills add mattpocock/skills --skill research`
